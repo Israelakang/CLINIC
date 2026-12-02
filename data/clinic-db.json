@@ -1,0 +1,2224 @@
+{
+  "patients": [
+    {
+      "id": 1,
+      "firstName": "Betty",
+      "lastName": "White",
+      "type": "",
+      "phone": "3286147299",
+      "email": "Betty.White@gmail.com",
+      "address": "Ap #556-4411 Rutrum Street",
+      "city": "Mobile",
+      "state": "Alabama",
+      "zip": "35341",
+      "startDate": "",
+      "birthDate": "",
+      "notes": ""
+    },
+    {
+      "id": 2,
+      "firstName": "Dolores",
+      "lastName": "Richman",
+      "type": "",
+      "phone": "3455894869",
+      "email": "Dolores.Richman@gmail.com",
+      "address": "438-5218 Suspendisse Rd.",
+      "city": "Racine",
+      "state": "Wisconsin",
+      "zip": "69816",
+      "startDate": "",
+      "birthDate": "",
+      "notes": ""
+    },
+    {
+      "id": 3,
+      "firstName": "Fred",
+      "lastName": "Fredders",
+      "type": "Referral",
+      "phone": "3182548454",
+      "email": "Fred@Fredders.com",
+      "address": "1234 Main St",
+      "city": "Los Angeles",
+      "state": "California",
+      "zip": "90232",
+      "startDate": "2022-01-15",
+      "birthDate": "1978-01-20",
+      "notes": "Primary referral patient with recurring orthopedic checkups."
+    },
+    {
+      "id": 4,
+      "firstName": "John",
+      "lastName": "James",
+      "type": "",
+      "phone": "3497730067",
+      "email": "John.James@gmail.com",
+      "address": "6437 Mi Avenue",
+      "city": "Sioux City",
+      "state": "IA",
+      "zip": "95515",
+      "startDate": "",
+      "birthDate": "",
+      "notes": ""
+    },
+    {
+      "id": 5,
+      "firstName": "Lisa",
+      "lastName": "Perkns",
+      "type": "",
+      "phone": "3617832508",
+      "email": "Lisa.Perkins@gmail.com",
+      "address": "Ap #785-6421 Nulla Rd.",
+      "city": "Grand Island",
+      "state": "Nebraska",
+      "zip": "75119",
+      "startDate": "",
+      "birthDate": "",
+      "notes": ""
+    },
+    {
+      "id": 6,
+      "firstName": "Mary",
+      "lastName": "Badger",
+      "type": "",
+      "phone": "3652218440",
+      "email": "Mary.Badger@gmail.com",
+      "address": "Ap #989-7612 A Avenue",
+      "city": "Boise",
+      "state": "ID",
+      "zip": "18065",
+      "startDate": "",
+      "birthDate": "",
+      "notes": ""
+    },
+    {
+      "id": 7,
+      "firstName": "Nancy",
+      "lastName": "Smith",
+      "type": "",
+      "phone": "3656677181",
+      "email": "Nancy.Smith@gmail.com",
+      "address": "3365 Fermentum St.",
+      "city": "Boston",
+      "state": "Massachusetts",
+      "zip": "39456",
+      "startDate": "",
+      "birthDate": "",
+      "notes": ""
+    },
+    {
+      "id": 8,
+      "firstName": "Sandy",
+      "lastName": "Beach",
+      "type": "",
+      "phone": "3767682976",
+      "email": "Sandy.Beach@gmail.com",
+      "address": "Ap #957-6656 Sed Rd.",
+      "city": "Kenosha",
+      "state": "WI",
+      "zip": "78200",
+      "startDate": "",
+      "birthDate": "",
+      "notes": ""
+    },
+    {
+      "id": 9,
+      "firstName": "Fred",
+      "lastName": "Johnson",
+      "type": "Walk-In",
+      "phone": "",
+      "email": "",
+      "address": "",
+      "city": "",
+      "state": "",
+      "zip": "",
+      "startDate": "",
+      "birthDate": "",
+      "notes": ""
+    },
+    {
+      "id": 10,
+      "firstName": "Harry",
+      "lastName": "Johnson",
+      "type": "Walk-In",
+      "phone": "",
+      "email": "",
+      "address": "",
+      "city": "",
+      "state": "",
+      "zip": "",
+      "startDate": "",
+      "birthDate": "",
+      "notes": ""
+    }
+  ],
+  "staff": [
+    {
+      "id": 1,
+      "name": "Dr. Fredders",
+      "phone": "3286147299",
+      "email": "Fred.Fredders@gmail.com",
+      "address": "P.O. Box 148, 1324 Iaculis Av.",
+      "city": "Racine",
+      "state": "MI",
+      "zip": "43119",
+      "notes": "Orthopedic & trauma care lead."
+    },
+    {
+      "id": 2,
+      "name": "Dr. Davidson",
+      "phone": "3455894869",
+      "email": "Dave.Davidson@gmail.com",
+      "address": "P.O. Box 257, 6235 Pharetra Rd.",
+      "city": "Wyoming",
+      "state": "WY",
+      "zip": "59900",
+      "notes": "General internal medicine."
+    },
+    {
+      "id": 3,
+      "name": "Dr. Parker",
+      "phone": "3488520913",
+      "email": "Peter.Parker@gmail.com",
+      "address": "2646 Eu Rd.",
+      "city": "Indianapolis",
+      "state": "IN",
+      "zip": "59677",
+      "notes": "Musculoskeletal & diagnostic imaging."
+    },
+    {
+      "id": 4,
+      "name": "Dr. Smith",
+      "phone": "3497730067",
+      "email": "Mary.Smith@gmail.com",
+      "address": "106-1114 Interdum Road",
+      "city": "South Bend",
+      "state": "IN",
+      "zip": "43779",
+      "notes": "Primary care & preventive medicine."
+    },
+    {
+      "id": 5,
+      "name": "Dr. Mason",
+      "phone": "3617832508",
+      "email": "Mark.Mason@gmail.com",
+      "address": "662-4582 Porttitor Rd.",
+      "city": "Oklahoma City",
+      "state": "Oklahoma",
+      "zip": "53512",
+      "notes": "Outpatient procedures & urgent care."
+    },
+    {
+      "id": 6,
+      "name": "Dr. Johnson",
+      "phone": "3652218440",
+      "email": "Jack.Johnson@gmail.com",
+      "address": "Ap #577-7501 Purus Street",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94940",
+      "notes": "Rehabilitation & sports injury."
+    },
+    {
+      "id": 7,
+      "name": "Dr. Mathews",
+      "phone": "3656677181",
+      "email": "Lisa.Mathews@gmail.com",
+      "address": "P.O. Box 421, 5390 Ultrices Rd.",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "zip": "61338",
+      "notes": "Spine & back treatment specialist."
+    },
+    {
+      "id": 8,
+      "name": "Dr. Perkins",
+      "phone": "3767682976",
+      "email": "Greg.Perkins@gmail.com",
+      "address": "560-6072 Luctus St.",
+      "city": "Frederick",
+      "state": "Maryland",
+      "zip": "96702",
+      "notes": "Diagnostic evaluation & acute care."
+    },
+    {
+      "id": 9,
+      "name": "Dr. Withers",
+      "phone": "4060442480",
+      "email": "Anita.Withers@gmail.com",
+      "address": "P.O. Box 945, 3675 Ullamcorper Street",
+      "city": "",
+      "state": "Wyoming",
+      "zip": "89637",
+      "notes": "Family medicine & lab review."
+    },
+    {
+      "id": 10,
+      "name": "Dr. Hopkins",
+      "phone": "4105775808",
+      "email": "Kay.Hopkins@gmail.com",
+      "address": "593-4880 Vitae St.",
+      "city": "College",
+      "state": "Alaska",
+      "zip": "99760",
+      "notes": "Senior attending physician."
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "name": "Evaluation",
+      "description": "Complete Health Examination & Evaluation",
+      "duration": "01:00",
+      "cost": 100,
+      "price": 200
+    },
+    {
+      "id": 2,
+      "name": "Back Treatment",
+      "description": "Treatment of back pain",
+      "duration": "00:45",
+      "cost": 150,
+      "price": 300
+    },
+    {
+      "id": 3,
+      "name": "x-Ray Film",
+      "description": "Full x-ray and evaluation",
+      "duration": "00:30",
+      "cost": 250,
+      "price": 500
+    },
+    {
+      "id": 4,
+      "name": "Lab Work",
+      "description": "Complete lab work and report",
+      "duration": "01:00",
+      "cost": 85,
+      "price": 170
+    },
+    {
+      "id": 5,
+      "name": "Prescribe",
+      "description": "Prescribe medicine for treatment",
+      "duration": "00:30",
+      "cost": 45,
+      "price": 90
+    },
+    {
+      "id": 6,
+      "name": "Cast",
+      "description": "Applied cast to broken limb",
+      "duration": "02:00",
+      "cost": 245,
+      "price": 490
+    },
+    {
+      "id": 7,
+      "name": "Stitches",
+      "description": "Applied stitches to open wound",
+      "duration": "01:30",
+      "cost": 125,
+      "price": 250
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "date": "2022-07-13",
+      "startTime": "14:30",
+      "duration": "04:00",
+      "staffName": "Dr. Fredders",
+      "serviceName": "Stitches",
+      "visitReason": "Broken Leg",
+      "doctorNotes": "Put Cast on broken leg"
+    },
+    {
+      "id": 2,
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "date": "2022-07-13",
+      "startTime": "10:00",
+      "duration": "01:00",
+      "staffName": "Dr. Parker",
+      "serviceName": "Back Treatment",
+      "visitReason": "Headaches",
+      "doctorNotes": "Medicine Prescribed"
+    },
+    {
+      "id": 3,
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "date": "2022-07-11",
+      "startTime": "17:30",
+      "duration": "01:30",
+      "staffName": "Dr. Mathews",
+      "serviceName": "Evaluation",
+      "visitReason": "Hand Pain",
+      "doctorNotes": "Test Notes"
+    },
+    {
+      "id": 4,
+      "patientId": 6,
+      "patientName": "Badger, Mary",
+      "date": "2022-07-13",
+      "startTime": "08:30",
+      "duration": "03:00",
+      "staffName": "Dr. Fredders",
+      "serviceName": "Prescribe",
+      "visitReason": "Neck Pain",
+      "doctorNotes": "Check neck"
+    },
+    {
+      "id": 5,
+      "patientId": 5,
+      "patientName": "Perkns, Lisa",
+      "date": "2022-07-11",
+      "startTime": "11:30",
+      "duration": "02:00",
+      "staffName": "Dr. Hopkins",
+      "serviceName": "Cast",
+      "visitReason": "Knee Pain",
+      "doctorNotes": ""
+    },
+    {
+      "id": 7,
+      "patientId": 6,
+      "patientName": "Badger, Mary",
+      "date": "2022-07-01",
+      "startTime": "14:30",
+      "duration": "04:00",
+      "staffName": "Dr. Parker",
+      "serviceName": "Evaluation",
+      "visitReason": "Broken Leg",
+      "doctorNotes": "Put Cast on broken leg"
+    },
+    {
+      "id": 8,
+      "patientId": 8,
+      "patientName": "Beach, Sandy",
+      "date": "2022-07-02",
+      "startTime": "09:30",
+      "duration": "01:00",
+      "staffName": "Dr. Mathews",
+      "serviceName": "Back Treatment",
+      "visitReason": "Headaches",
+      "doctorNotes": "Medicine Prescribed"
+    },
+    {
+      "id": 9,
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "date": "2022-07-03",
+      "startTime": "17:30",
+      "duration": "01:30",
+      "staffName": "Dr. Withers",
+      "serviceName": "Evaluation",
+      "visitReason": "Hand Pain",
+      "doctorNotes": "Test Notes"
+    },
+    {
+      "id": 10,
+      "patientId": 4,
+      "patientName": "James, John",
+      "date": "2022-07-04",
+      "startTime": "09:00",
+      "duration": "03:00",
+      "staffName": "Dr. Hopkins",
+      "serviceName": "x-Ray Film",
+      "visitReason": "Neck Pain",
+      "doctorNotes": "Check neck"
+    },
+    {
+      "id": 11,
+      "patientId": 5,
+      "patientName": "Perkns, Lisa",
+      "date": "2022-07-05",
+      "startTime": "11:30",
+      "duration": "02:00",
+      "staffName": "Dr. Fredders",
+      "serviceName": "Cast",
+      "visitReason": "Knee Pain",
+      "doctorNotes": ""
+    },
+    {
+      "id": 12,
+      "patientId": 2,
+      "patientName": "Richman, Dolores",
+      "date": "2022-07-06",
+      "startTime": "09:30",
+      "duration": "00:30",
+      "staffName": "Dr. Parker",
+      "serviceName": "Lab Work",
+      "visitReason": "Fever",
+      "doctorNotes": ""
+    },
+    {
+      "id": 13,
+      "patientId": 7,
+      "patientName": "Smith, Nancy",
+      "date": "2022-07-07",
+      "startTime": "14:30",
+      "duration": "04:00",
+      "staffName": "Dr. Mathews",
+      "serviceName": "Evaluation",
+      "visitReason": "Broken Leg",
+      "doctorNotes": "Put Cast on broken leg"
+    },
+    {
+      "id": 14,
+      "patientId": 1,
+      "patientName": "White, Betty",
+      "date": "2022-07-08",
+      "startTime": "09:30",
+      "duration": "01:00",
+      "staffName": "Dr. Withers",
+      "serviceName": "Back Treatment",
+      "visitReason": "Headaches",
+      "doctorNotes": "Medicine Prescribed"
+    },
+    {
+      "id": 15,
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "date": "2022-07-09",
+      "startTime": "17:30",
+      "duration": "01:30",
+      "staffName": "Dr. Hopkins",
+      "serviceName": "Evaluation",
+      "visitReason": "Hand Pain",
+      "doctorNotes": "Test Notes"
+    },
+    {
+      "id": 16,
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "date": "2022-07-10",
+      "startTime": "09:00",
+      "duration": "03:00",
+      "staffName": "Dr. Fredders",
+      "serviceName": "x-Ray Film",
+      "visitReason": "Neck Pain",
+      "doctorNotes": "Check neck"
+    },
+    {
+      "id": 17,
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "date": "2022-07-11",
+      "startTime": "11:30",
+      "duration": "02:00",
+      "staffName": "Dr. Parker",
+      "serviceName": "Cast",
+      "visitReason": "Knee Pain",
+      "doctorNotes": ""
+    },
+    {
+      "id": 18,
+      "patientId": 6,
+      "patientName": "Badger, Mary",
+      "date": "2022-07-12",
+      "startTime": "09:30",
+      "duration": "00:30",
+      "staffName": "Dr. Mathews",
+      "serviceName": "Lab Work",
+      "visitReason": "Fever",
+      "doctorNotes": ""
+    },
+    {
+      "id": 19,
+      "patientId": 5,
+      "patientName": "Perkns, Lisa",
+      "date": "2022-07-13",
+      "startTime": "14:30",
+      "duration": "04:00",
+      "staffName": "Dr. Withers",
+      "serviceName": "Evaluation",
+      "visitReason": "Broken Leg",
+      "doctorNotes": "Put Cast on broken leg"
+    },
+    {
+      "id": 20,
+      "patientId": 2,
+      "patientName": "Richman, Dolores",
+      "date": "2022-07-14",
+      "startTime": "09:30",
+      "duration": "01:00",
+      "staffName": "Dr. Hopkins",
+      "serviceName": "Back Treatment",
+      "visitReason": "Headaches",
+      "doctorNotes": "Medicine Prescribed"
+    },
+    {
+      "id": 21,
+      "patientId": 6,
+      "patientName": "Badger, Mary",
+      "date": "2022-07-15",
+      "startTime": "17:30",
+      "duration": "01:30",
+      "staffName": "Dr. Fredders",
+      "serviceName": "Evaluation",
+      "visitReason": "Hand Pain",
+      "doctorNotes": "Test Notes"
+    },
+    {
+      "id": 22,
+      "patientId": 8,
+      "patientName": "Beach, Sandy",
+      "date": "2022-07-16",
+      "startTime": "09:00",
+      "duration": "03:00",
+      "staffName": "Dr. Parker",
+      "serviceName": "x-Ray Film",
+      "visitReason": "Neck Pain",
+      "doctorNotes": "Check neck"
+    },
+    {
+      "id": 23,
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "date": "2022-07-13",
+      "startTime": "13:00",
+      "duration": "02:00",
+      "staffName": "Dr. Mathews",
+      "serviceName": "Cast",
+      "visitReason": "Knee Pain",
+      "doctorNotes": ""
+    },
+    {
+      "id": 24,
+      "patientId": 4,
+      "patientName": "James, John",
+      "date": "2022-07-18",
+      "startTime": "09:30",
+      "duration": "00:30",
+      "staffName": "Dr. Withers",
+      "serviceName": "Lab Work",
+      "visitReason": "Fever",
+      "doctorNotes": ""
+    },
+    {
+      "id": 25,
+      "patientId": 5,
+      "patientName": "Perkns, Lisa",
+      "date": "2022-07-19",
+      "startTime": "14:30",
+      "duration": "04:00",
+      "staffName": "Dr. Hopkins",
+      "serviceName": "Evaluation",
+      "visitReason": "Broken Leg",
+      "doctorNotes": "Put Cast on broken leg"
+    },
+    {
+      "id": 26,
+      "patientId": 2,
+      "patientName": "Richman, Dolores",
+      "date": "2022-07-20",
+      "startTime": "09:30",
+      "duration": "01:00",
+      "staffName": "Dr. Fredders",
+      "serviceName": "Back Treatment",
+      "visitReason": "Headaches",
+      "doctorNotes": "Medicine Prescribed"
+    },
+    {
+      "id": 27,
+      "patientId": 7,
+      "patientName": "Smith, Nancy",
+      "date": "2022-07-01",
+      "startTime": "17:30",
+      "duration": "01:30",
+      "staffName": "Dr. Parker",
+      "serviceName": "Evaluation",
+      "visitReason": "Hand Pain",
+      "doctorNotes": "Test Notes"
+    },
+    {
+      "id": 28,
+      "patientId": 1,
+      "patientName": "White, Betty",
+      "date": "2022-07-02",
+      "startTime": "09:00",
+      "duration": "03:00",
+      "staffName": "Dr. Mathews",
+      "serviceName": "x-Ray Film",
+      "visitReason": "Neck Pain",
+      "doctorNotes": "Check neck"
+    },
+    {
+      "id": 29,
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "date": "2022-07-03",
+      "startTime": "11:30",
+      "duration": "02:00",
+      "staffName": "Dr. Withers",
+      "serviceName": "Cast",
+      "visitReason": "Knee Pain",
+      "doctorNotes": ""
+    },
+    {
+      "id": 30,
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "date": "2022-07-04",
+      "startTime": "09:30",
+      "duration": "00:30",
+      "staffName": "Dr. Hopkins",
+      "serviceName": "Lab Work",
+      "visitReason": "Fever",
+      "doctorNotes": ""
+    },
+    {
+      "id": 31,
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "date": "2022-07-05",
+      "startTime": "14:30",
+      "duration": "04:00",
+      "staffName": "Dr. Fredders",
+      "serviceName": "Evaluation",
+      "visitReason": "Broken Leg",
+      "doctorNotes": "Put Cast on broken leg"
+    },
+    {
+      "id": 32,
+      "patientId": 6,
+      "patientName": "Badger, Mary",
+      "date": "2022-07-06",
+      "startTime": "09:30",
+      "duration": "01:00",
+      "staffName": "Dr. Parker",
+      "serviceName": "Back Treatment",
+      "visitReason": "Headaches",
+      "doctorNotes": "Medicine Prescribed"
+    },
+    {
+      "id": 33,
+      "patientId": 5,
+      "patientName": "Perkns, Lisa",
+      "date": "2022-07-07",
+      "startTime": "17:30",
+      "duration": "01:30",
+      "staffName": "Dr. Mathews",
+      "serviceName": "Evaluation",
+      "visitReason": "Hand Pain",
+      "doctorNotes": "Test Notes"
+    },
+    {
+      "id": 34,
+      "patientId": 2,
+      "patientName": "Richman, Dolores",
+      "date": "2022-07-08",
+      "startTime": "09:00",
+      "duration": "03:00",
+      "staffName": "Dr. Withers",
+      "serviceName": "x-Ray Film",
+      "visitReason": "Neck Pain",
+      "doctorNotes": "Check neck"
+    },
+    {
+      "id": 35,
+      "patientId": 6,
+      "patientName": "Badger, Mary",
+      "date": "2022-07-09",
+      "startTime": "11:30",
+      "duration": "02:00",
+      "staffName": "Dr. Hopkins",
+      "serviceName": "Cast",
+      "visitReason": "Knee Pain",
+      "doctorNotes": ""
+    },
+    {
+      "id": 36,
+      "patientId": 8,
+      "patientName": "Beach, Sandy",
+      "date": "2022-07-10",
+      "startTime": "09:30",
+      "duration": "00:30",
+      "staffName": "Dr. Withers",
+      "serviceName": "Lab Work",
+      "visitReason": "Fever",
+      "doctorNotes": ""
+    },
+    {
+      "id": 37,
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "date": "2022-07-11",
+      "startTime": "14:30",
+      "duration": "04:00",
+      "staffName": "Dr. Parker",
+      "serviceName": "Evaluation",
+      "visitReason": "Broken Leg",
+      "doctorNotes": "Put Cast on broken leg"
+    },
+    {
+      "id": 38,
+      "patientId": 4,
+      "patientName": "James, John",
+      "date": "2022-07-01",
+      "startTime": "09:30",
+      "duration": "01:00",
+      "staffName": "Dr. Mathews",
+      "serviceName": "Back Treatment",
+      "visitReason": "Headaches",
+      "doctorNotes": "Medicine Prescribed"
+    },
+    {
+      "id": 39,
+      "patientId": 5,
+      "patientName": "Perkns, Lisa",
+      "date": "2022-07-02",
+      "startTime": "17:30",
+      "duration": "01:30",
+      "staffName": "Dr. Withers",
+      "serviceName": "Evaluation",
+      "visitReason": "Hand Pain",
+      "doctorNotes": "Test Notes"
+    },
+    {
+      "id": 40,
+      "patientId": 2,
+      "patientName": "Richman, Dolores",
+      "date": "2022-07-03",
+      "startTime": "09:00",
+      "duration": "03:00",
+      "staffName": "Dr. Hopkins",
+      "serviceName": "x-Ray Film",
+      "visitReason": "Neck Pain",
+      "doctorNotes": "Check neck"
+    },
+    {
+      "id": 41,
+      "patientId": 7,
+      "patientName": "Smith, Nancy",
+      "date": "2022-07-03",
+      "startTime": "11:30",
+      "duration": "02:00",
+      "staffName": "Dr. Fredders",
+      "serviceName": "Cast",
+      "visitReason": "Knee Pain",
+      "doctorNotes": ""
+    },
+    {
+      "id": 42,
+      "patientId": 1,
+      "patientName": "White, Betty",
+      "date": "2022-07-10",
+      "startTime": "09:30",
+      "duration": "00:30",
+      "staffName": "Dr. Parker",
+      "serviceName": "Lab Work",
+      "visitReason": "Fever",
+      "doctorNotes": ""
+    },
+    {
+      "id": 43,
+      "patientId": 5,
+      "patientName": "Perkns, Lisa",
+      "date": "2022-07-04",
+      "startTime": "14:30",
+      "duration": "04:00",
+      "staffName": "Dr. Mathews",
+      "serviceName": "Evaluation",
+      "visitReason": "Broken Leg",
+      "doctorNotes": "Put Cast on broken leg"
+    },
+    {
+      "id": 44,
+      "patientId": 2,
+      "patientName": "Richman, Dolores",
+      "date": "2022-07-15",
+      "startTime": "09:30",
+      "duration": "01:00",
+      "staffName": "Dr. Withers",
+      "serviceName": "Back Treatment",
+      "visitReason": "Headaches",
+      "doctorNotes": "Medicine Prescribed"
+    },
+    {
+      "id": 45,
+      "patientId": 6,
+      "patientName": "Smith, Nancy",
+      "date": "2022-07-13",
+      "startTime": "17:30",
+      "duration": "01:30",
+      "staffName": "Dr. Hopkins",
+      "serviceName": "Evaluation",
+      "visitReason": "Hand Pain",
+      "doctorNotes": "Test Notes"
+    },
+    {
+      "id": 46,
+      "patientId": 1,
+      "patientName": "White, Betty",
+      "date": "2022-07-13",
+      "startTime": "10:30",
+      "duration": "03:00",
+      "staffName": "Dr. Withers",
+      "serviceName": "x-Ray Film",
+      "visitReason": "Neck Pain",
+      "doctorNotes": "Check neck"
+    },
+    {
+      "id": 47,
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "date": "2022-07-06",
+      "startTime": "11:30",
+      "duration": "02:00",
+      "staffName": "Dr. Withers",
+      "serviceName": "Cast",
+      "visitReason": "Knee Pain",
+      "doctorNotes": ""
+    },
+    {
+      "id": 48,
+      "patientId": 4,
+      "patientName": "Fredders, Fred",
+      "date": "2022-07-14",
+      "startTime": "09:30",
+      "duration": "00:30",
+      "staffName": "Dr. Parker",
+      "serviceName": "Lab Work",
+      "visitReason": "Fever",
+      "doctorNotes": ""
+    },
+    {
+      "id": 49,
+      "patientId": 5,
+      "patientName": "Fredders, Fred",
+      "date": "2022-07-07",
+      "startTime": "14:30",
+      "duration": "04:00",
+      "staffName": "Dr. Parker",
+      "serviceName": "Evaluation",
+      "visitReason": "Broken Leg",
+      "doctorNotes": "Put Cast on broken leg"
+    },
+    {
+      "id": 50,
+      "patientId": 2,
+      "patientName": "Badger, Mary",
+      "date": "2022-07-12",
+      "startTime": "09:30",
+      "duration": "01:00",
+      "staffName": "Dr. Fredders",
+      "serviceName": "Back Treatment",
+      "visitReason": "Headaches",
+      "doctorNotes": "Medicine Prescribed"
+    },
+    {
+      "id": 51,
+      "patientId": 7,
+      "patientName": "Perkns, Lisa",
+      "date": "2022-07-08",
+      "startTime": "17:30",
+      "duration": "01:30",
+      "staffName": "Dr. Parker",
+      "serviceName": "Evaluation",
+      "visitReason": "Hand Pain",
+      "doctorNotes": "Test Notes"
+    },
+    {
+      "id": 52,
+      "patientId": 1,
+      "patientName": "Richman, Dolores",
+      "date": "2022-07-11",
+      "startTime": "09:00",
+      "duration": "03:00",
+      "staffName": "Dr. Parker",
+      "serviceName": "x-Ray Film",
+      "visitReason": "Neck Pain",
+      "doctorNotes": "Check neck"
+    },
+    {
+      "id": 53,
+      "patientId": 2,
+      "patientName": "Badger, Mary",
+      "date": "2022-07-09",
+      "startTime": "11:30",
+      "duration": "02:00",
+      "staffName": "Dr. Withers",
+      "serviceName": "Cast",
+      "visitReason": "Knee Pain",
+      "doctorNotes": ""
+    },
+    {
+      "id": 54,
+      "patientId": 6,
+      "patientName": "Beach, Sandy",
+      "date": "2022-07-11",
+      "startTime": "09:30",
+      "duration": "00:30",
+      "staffName": "Dr. Parker",
+      "serviceName": "Lab Work",
+      "visitReason": "Fever",
+      "doctorNotes": ""
+    },
+    {
+      "id": 55,
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "date": "2022-07-15",
+      "startTime": "09:00",
+      "duration": "01:00",
+      "staffName": "Dr. Mathews",
+      "serviceName": "Evaluation",
+      "visitReason": "Leg Pain",
+      "doctorNotes": ""
+    },
+    {
+      "id": 56,
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "date": "2022-07-10",
+      "startTime": "09:00",
+      "duration": "01:00",
+      "staffName": "Dr. Parker",
+      "serviceName": "Evaluation",
+      "visitReason": "",
+      "doctorNotes": ""
+    }
+  ],
+  "invoices": [
+    {
+      "id": 1,
+      "appointmentId": 2,
+      "date": "2022-01-15",
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "staffName": "Dr. Mathews",
+      "terms": "Net 30",
+      "dueDate": "2022-07-09",
+      "payments": 400,
+      "status": "Pending",
+      "footer": "Thank You",
+      "total": 3339,
+      "balance": 2939,
+      "items": [
+        {
+          "id": "seed-1-1",
+          "itemName": "Back Treatment",
+          "description": "Treatment of back pain",
+          "qty": 1,
+          "unitPrice": 300
+        },
+        {
+          "id": "seed-1-2",
+          "itemName": "Evaluation",
+          "description": "Complete Health Examination & Evaluation",
+          "qty": 1,
+          "unitPrice": 200
+        },
+        {
+          "id": "seed-1-3",
+          "itemName": "x-Ray Film",
+          "description": "Full x-ray and evaluation",
+          "qty": 1,
+          "unitPrice": 500
+        },
+        {
+          "id": "seed-1-4",
+          "itemName": "x-Ray Film",
+          "description": "Full x-ray and evaluation",
+          "qty": 1,
+          "unitPrice": 500
+        },
+        {
+          "id": "seed-1-5",
+          "itemName": "Lab Work",
+          "description": "Complete lab work and report",
+          "qty": 1,
+          "unitPrice": 170
+        },
+        {
+          "id": "seed-1-6",
+          "itemName": "Lab Work",
+          "description": "Complete lab work and report",
+          "qty": 1,
+          "unitPrice": 170
+        },
+        {
+          "id": "seed-1-7",
+          "itemName": "Prescribe",
+          "description": "Prescribe medicine for treatment",
+          "qty": 1,
+          "unitPrice": 90
+        },
+        {
+          "id": "seed-1-8",
+          "itemName": "Prescribe",
+          "description": "Prescribe medicine for treatment",
+          "qty": 1,
+          "unitPrice": 90
+        },
+        {
+          "id": "seed-1-9",
+          "itemName": "x-Ray Film",
+          "description": "Full x-ray and evaluation",
+          "qty": 2,
+          "unitPrice": 500
+        },
+        {
+          "id": "seed-1-10",
+          "itemName": "Lab Work",
+          "description": "Complete lab work and report",
+          "qty": 1,
+          "unitPrice": 170
+        },
+        {
+          "id": "seed-1-11",
+          "itemName": "Stitches",
+          "description": "Applied stitches to open wound",
+          "qty": 1,
+          "unitPrice": 250
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "appointmentId": 3,
+      "date": "2022-07-11",
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "staffName": "Dr. Davidson",
+      "terms": "Net 30",
+      "dueDate": "2022-07-09",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 210,
+      "balance": 210,
+      "items": [
+        {
+          "id": "seed-2-12",
+          "itemName": "Stitches",
+          "description": "Applied stitches to open wound",
+          "qty": 1,
+          "unitPrice": 250
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "appointmentId": 4,
+      "date": "2022-07-11",
+      "patientId": 3,
+      "patientName": "Badger, Mary",
+      "staffName": "Dr. Parker",
+      "terms": "Net 30",
+      "dueDate": "2022-07-09",
+      "payments": 400,
+      "status": "Part. Paid",
+      "footer": "Summer Promo",
+      "total": 525,
+      "balance": 125,
+      "items": [
+        {
+          "id": "seed-3-13",
+          "itemName": "x-Ray Film",
+          "description": "Full x-ray and evaluation",
+          "qty": 1,
+          "unitPrice": 500
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "appointmentId": 6,
+      "date": "2022-05-12",
+      "patientId": 3,
+      "patientName": "Richman, Dolores",
+      "staffName": "Dr. Parker",
+      "terms": "Net 30",
+      "dueDate": "2022-07-09",
+      "payments": 178.5,
+      "status": "Fully Paid",
+      "footer": "Thank You",
+      "total": 178.5,
+      "balance": 0,
+      "items": [
+        {
+          "id": "seed-4-14",
+          "itemName": "Lab Work",
+          "description": "Complete lab work and report",
+          "qty": 1,
+          "unitPrice": 170
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "appointmentId": 2,
+      "date": "2022-07-13",
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "staffName": "Dr. Fredders",
+      "terms": "Net 60",
+      "dueDate": "2022-09-11",
+      "payments": 1134,
+      "status": "Fully Paid",
+      "footer": "Thank You",
+      "total": 1134,
+      "balance": 0,
+      "items": [
+        {
+          "id": "seed-5-15",
+          "itemName": "x-Ray Film",
+          "description": "Full x-ray and evaluation",
+          "qty": 1,
+          "unitPrice": 500
+        },
+        {
+          "id": "seed-5-16",
+          "itemName": "Cast",
+          "description": "Applied cast to broken limb",
+          "qty": 1,
+          "unitPrice": 490
+        },
+        {
+          "id": "seed-5-17",
+          "itemName": "Prescribe",
+          "description": "Prescribe medicine for treatment",
+          "qty": 1,
+          "unitPrice": 90
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "appointmentId": 3,
+      "date": "2022-07-11",
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "staffName": "Dr. Parker",
+      "terms": "Net 15",
+      "dueDate": "2022-07-26",
+      "payments": 200,
+      "status": "Part. Paid",
+      "footer": "Thank You",
+      "total": 273,
+      "balance": 73,
+      "items": [
+        {
+          "id": "seed-6-18",
+          "itemName": "Prescribe",
+          "description": "Prescribe medicine for treatment",
+          "qty": 1,
+          "unitPrice": 90
+        },
+        {
+          "id": "seed-6-19",
+          "itemName": "Lab Work",
+          "description": "Complete lab work and report",
+          "qty": 1,
+          "unitPrice": 170
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "appointmentId": 4,
+      "date": "2022-07-13",
+      "patientId": 6,
+      "patientName": "Badger, Mary",
+      "staffName": "Dr. Mathews",
+      "terms": "Net 30",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Part. Paid",
+      "footer": "Thank You",
+      "total": 1541,
+      "balance": 1541,
+      "items": []
+    },
+    {
+      "id": 8,
+      "appointmentId": 5,
+      "date": "2022-07-11",
+      "patientId": 5,
+      "patientName": "Perkns, Lisa",
+      "staffName": "Dr. Withers",
+      "terms": "Net 60",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Pending",
+      "footer": "Thank You",
+      "total": 514.5,
+      "balance": 514.5,
+      "items": [
+        {
+          "id": "seed-8-20",
+          "itemName": "Cast",
+          "description": "Applied cast to broken limb",
+          "qty": 1,
+          "unitPrice": 490
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "appointmentId": 6,
+      "date": "2022-07-15",
+      "patientId": 2,
+      "patientName": "Richman, Dolores",
+      "staffName": "Dr. Hopkins",
+      "terms": "Due On Receipt",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Pending",
+      "footer": "Thank You",
+      "total": 262.5,
+      "balance": 262.5,
+      "items": [
+        {
+          "id": "seed-9-21",
+          "itemName": "Stitches",
+          "description": "Applied stitches to open wound",
+          "qty": 1,
+          "unitPrice": 250
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "appointmentId": 7,
+      "date": "2022-07-01",
+      "patientId": 6,
+      "patientName": "Badger, Mary",
+      "staffName": "Dr. Fredders",
+      "terms": "Net 15",
+      "dueDate": "",
+      "payments": 178.5,
+      "status": "Part. Paid",
+      "footer": "Thank You",
+      "total": 966,
+      "balance": 787.5,
+      "items": [
+        {
+          "id": "seed-10-22",
+          "itemName": "Lab Work",
+          "description": "Complete lab work and report",
+          "qty": 1,
+          "unitPrice": 170
+        },
+        {
+          "id": "seed-10-23",
+          "itemName": "x-Ray Film",
+          "description": "Full x-ray and evaluation",
+          "qty": 1,
+          "unitPrice": 500
+        },
+        {
+          "id": "seed-10-24",
+          "itemName": "Stitches",
+          "description": "Applied stitches to open wound",
+          "qty": 1,
+          "unitPrice": 250
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "appointmentId": 8,
+      "date": "2022-07-02",
+      "patientId": 8,
+      "patientName": "Beach, Sandy",
+      "staffName": "Dr. Parker",
+      "terms": "Net 30",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 735,
+      "balance": 735,
+      "items": [
+        {
+          "id": "seed-11-25",
+          "itemName": "x-Ray Film",
+          "description": "Full x-ray and evaluation",
+          "qty": 1,
+          "unitPrice": 500
+        },
+        {
+          "id": "seed-11-26",
+          "itemName": "Evaluation",
+          "description": "Complete Health Examination & Evaluation",
+          "qty": 1,
+          "unitPrice": 200
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "appointmentId": 9,
+      "date": "2022-02-15",
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "staffName": "Dr. Mathews",
+      "terms": "Net 60",
+      "dueDate": "2022-07-14",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 1417.5,
+      "balance": 1417.5,
+      "items": [
+        {
+          "id": "seed-12-27",
+          "itemName": "Lab Work",
+          "description": "Complete lab work and report",
+          "qty": 1,
+          "unitPrice": 170
+        },
+        {
+          "id": "seed-12-28",
+          "itemName": "Prescribe",
+          "description": "Prescribe medicine for treatment",
+          "qty": 2,
+          "unitPrice": 90
+        },
+        {
+          "id": "seed-12-29",
+          "itemName": "Stitches",
+          "description": "Applied stitches to open wound",
+          "qty": 4,
+          "unitPrice": 250
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "appointmentId": 10,
+      "date": "2022-07-04",
+      "patientId": 4,
+      "patientName": "James, John",
+      "staffName": "Dr. Withers",
+      "terms": "Due On Receipt",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Pending",
+      "footer": "Thank You",
+      "total": 273,
+      "balance": 273,
+      "items": [
+        {
+          "id": "seed-13-30",
+          "itemName": "Prescribe",
+          "description": "Prescribe medicine for treatment",
+          "qty": 1,
+          "unitPrice": 90
+        },
+        {
+          "id": "seed-13-31",
+          "itemName": "Lab Work",
+          "description": "Complete lab work and report",
+          "qty": 1,
+          "unitPrice": 170
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "appointmentId": 11,
+      "date": "2022-07-05",
+      "patientId": 5,
+      "patientName": "Perkns, Lisa",
+      "staffName": "Dr. Hopkins",
+      "terms": "Net 15",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 262.5,
+      "balance": 262.5,
+      "items": [
+        {
+          "id": "seed-14-32",
+          "itemName": "Stitches",
+          "description": "Applied stitches to open wound",
+          "qty": 1,
+          "unitPrice": 250
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "appointmentId": 12,
+      "date": "2022-07-06",
+      "patientId": 2,
+      "patientName": "Richman, Dolores",
+      "staffName": "Dr. Fredders",
+      "terms": "Net 30",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 178.5,
+      "balance": 178.5,
+      "items": [
+        {
+          "id": "seed-15-33",
+          "itemName": "Lab Work",
+          "description": "Complete lab work and report",
+          "qty": 1,
+          "unitPrice": 170
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "appointmentId": 13,
+      "date": "2022-07-07",
+      "patientId": 7,
+      "patientName": "Smith, Nancy",
+      "staffName": "Dr. Parker",
+      "terms": "Net 60",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 94.5,
+      "balance": 94.5,
+      "items": [
+        {
+          "id": "seed-16-34",
+          "itemName": "Prescribe",
+          "description": "Prescribe medicine for treatment",
+          "qty": 1,
+          "unitPrice": 90
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "appointmentId": 14,
+      "date": "2022-03-15",
+      "patientId": 1,
+      "patientName": "White, Betty",
+      "staffName": "Dr. Mathews",
+      "terms": "Net 30",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Pending",
+      "footer": "Thank You",
+      "total": 178.5,
+      "balance": 178.5,
+      "items": [
+        {
+          "id": "seed-17-35",
+          "itemName": "Lab Work",
+          "description": "Complete lab work and report",
+          "qty": 1,
+          "unitPrice": 170
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "appointmentId": 15,
+      "date": "2022-03-16",
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "staffName": "Dr. Withers",
+      "terms": "Net 30",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 315,
+      "balance": 315,
+      "items": [
+        {
+          "id": "seed-18-36",
+          "itemName": "Back Treatment",
+          "description": "Treatment of back pain",
+          "qty": 1,
+          "unitPrice": 300
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "appointmentId": 16,
+      "date": "2022-07-10",
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "staffName": "Dr. Hopkins",
+      "terms": "Net 30",
+      "dueDate": "",
+      "payments": 400,
+      "status": "Part. Paid",
+      "footer": "Thank You",
+      "total": 693,
+      "balance": 293,
+      "items": [
+        {
+          "id": "seed-19-37",
+          "itemName": "Cast",
+          "description": "Applied cast to broken limb",
+          "qty": 1,
+          "unitPrice": 490
+        },
+        {
+          "id": "seed-19-38",
+          "itemName": "Lab Work",
+          "description": "Complete lab work and report",
+          "qty": 1,
+          "unitPrice": 170
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "appointmentId": 17,
+      "date": "2022-07-11",
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "staffName": "Dr. Fredders",
+      "terms": "Net 15",
+      "dueDate": "2022-07-26",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 703.5,
+      "balance": 703.5,
+      "items": [
+        {
+          "id": "seed-20-39",
+          "itemName": "x-Ray Film",
+          "description": "Full x-ray and evaluation",
+          "qty": 1,
+          "unitPrice": 500
+        },
+        {
+          "id": "seed-20-40",
+          "itemName": "Lab Work",
+          "description": "Complete lab work and report",
+          "qty": 1,
+          "unitPrice": 170
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "appointmentId": 18,
+      "date": "2022-04-15",
+      "patientId": 6,
+      "patientName": "Badger, Mary",
+      "staffName": "Dr. Parker",
+      "terms": "Due On Receipt",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Pending",
+      "footer": "Thank You",
+      "total": 787.5,
+      "balance": 787.5,
+      "items": [
+        {
+          "id": "seed-21-41",
+          "itemName": "x-Ray Film",
+          "description": "Full x-ray and evaluation",
+          "qty": 1,
+          "unitPrice": 500
+        },
+        {
+          "id": "seed-21-42",
+          "itemName": "Stitches",
+          "description": "Applied stitches to open wound",
+          "qty": 1,
+          "unitPrice": 250
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "appointmentId": 19,
+      "date": "2022-04-16",
+      "patientId": 5,
+      "patientName": "Perkns, Lisa",
+      "staffName": "Dr. Mathews",
+      "terms": "Net 15",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 304.5,
+      "balance": 304.5,
+      "items": [
+        {
+          "id": "seed-22-43",
+          "itemName": "Prescribe",
+          "description": "Prescribe medicine for treatment",
+          "qty": 1,
+          "unitPrice": 90
+        },
+        {
+          "id": "seed-22-44",
+          "itemName": "Evaluation",
+          "description": "Complete Health Examination & Evaluation",
+          "qty": 1,
+          "unitPrice": 200
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "appointmentId": 20,
+      "date": "2022-07-14",
+      "patientId": 2,
+      "patientName": "Richman, Dolores",
+      "staffName": "Dr. Withers",
+      "terms": "Net 30",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 493.5,
+      "balance": 493.5,
+      "items": [
+        {
+          "id": "seed-23-45",
+          "itemName": "Back Treatment",
+          "description": "Treatment of back pain",
+          "qty": 1,
+          "unitPrice": 300
+        },
+        {
+          "id": "seed-23-46",
+          "itemName": "Lab Work",
+          "description": "Complete lab work and report",
+          "qty": 1,
+          "unitPrice": 170
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "appointmentId": 21,
+      "date": "2022-07-15",
+      "patientId": 6,
+      "patientName": "Badger, Mary",
+      "staffName": "Dr. Hopkins",
+      "terms": "Net 60",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 514.5,
+      "balance": 514.5,
+      "items": []
+    },
+    {
+      "id": 25,
+      "appointmentId": 22,
+      "date": "2022-07-16",
+      "patientId": 8,
+      "patientName": "Beach, Sandy",
+      "staffName": "Dr. Fredders",
+      "terms": "Due On Receipt",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Pending",
+      "footer": "Thank You",
+      "total": 262.5,
+      "balance": 262.5,
+      "items": []
+    },
+    {
+      "id": 26,
+      "appointmentId": 23,
+      "date": "2022-07-17",
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "staffName": "Dr. Parker",
+      "terms": "Net 15",
+      "dueDate": "",
+      "payments": 700,
+      "status": "Part. Paid",
+      "footer": "Thank You",
+      "total": 840,
+      "balance": 140,
+      "items": [
+        {
+          "id": "seed-26-47",
+          "itemName": "Back Treatment",
+          "description": "Treatment of back pain",
+          "qty": 1,
+          "unitPrice": 300
+        },
+        {
+          "id": "seed-26-48",
+          "itemName": "x-Ray Film",
+          "description": "Full x-ray and evaluation",
+          "qty": 1,
+          "unitPrice": 500
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "appointmentId": 24,
+      "date": "2022-07-18",
+      "patientId": 4,
+      "patientName": "James, John",
+      "staffName": "Dr. Mathews",
+      "terms": "Net 30",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 735,
+      "balance": 735,
+      "items": []
+    },
+    {
+      "id": 28,
+      "appointmentId": 25,
+      "date": "2022-01-10",
+      "patientId": 5,
+      "patientName": "Perkns, Lisa",
+      "staffName": "Dr. Withers",
+      "terms": "Net 60",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 1254,
+      "balance": 1254,
+      "items": []
+    },
+    {
+      "id": 29,
+      "appointmentId": 26,
+      "date": "2022-07-20",
+      "patientId": 2,
+      "patientName": "Richman, Dolores",
+      "staffName": "Dr. Hopkins",
+      "terms": "Due On Receipt",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Pending",
+      "footer": "Thank You",
+      "total": 273,
+      "balance": 273,
+      "items": []
+    },
+    {
+      "id": 30,
+      "appointmentId": 27,
+      "date": "2022-07-01",
+      "patientId": 7,
+      "patientName": "Smith, Nancy",
+      "staffName": "Dr. Fredders",
+      "terms": "Net 15",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 262.5,
+      "balance": 262.5,
+      "items": []
+    },
+    {
+      "id": 31,
+      "appointmentId": 28,
+      "date": "2022-07-02",
+      "patientId": 1,
+      "patientName": "White, Betty",
+      "staffName": "Dr. Parker",
+      "terms": "Net 30",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 178.5,
+      "balance": 178.5,
+      "items": []
+    },
+    {
+      "id": 32,
+      "appointmentId": 29,
+      "date": "2022-07-03",
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "staffName": "Dr. Mathews",
+      "terms": "Net 60",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 94.5,
+      "balance": 94.5,
+      "items": []
+    },
+    {
+      "id": 33,
+      "appointmentId": 30,
+      "date": "2022-07-04",
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "staffName": "Dr. Withers",
+      "terms": "Net 30",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Pending",
+      "footer": "Thank You",
+      "total": 178.5,
+      "balance": 178.5,
+      "items": []
+    },
+    {
+      "id": 34,
+      "appointmentId": 31,
+      "date": "2022-07-05",
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "staffName": "Dr. Hopkins",
+      "terms": "Net 30",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 315,
+      "balance": 315,
+      "items": []
+    },
+    {
+      "id": 35,
+      "appointmentId": 32,
+      "date": "2022-07-06",
+      "patientId": 6,
+      "patientName": "Badger, Mary",
+      "staffName": "Dr. Fredders",
+      "terms": "Net 30",
+      "dueDate": "",
+      "payments": 400,
+      "status": "Part. Paid",
+      "footer": "Thank You",
+      "total": 514.5,
+      "balance": 114.5,
+      "items": []
+    },
+    {
+      "id": 36,
+      "appointmentId": 33,
+      "date": "2022-07-07",
+      "patientId": 5,
+      "patientName": "Perkns, Lisa",
+      "staffName": "Dr. Parker",
+      "terms": "Net 30",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 525,
+      "balance": 525,
+      "items": []
+    },
+    {
+      "id": 37,
+      "appointmentId": 34,
+      "date": "2022-07-08",
+      "patientId": 2,
+      "patientName": "Richman, Dolores",
+      "staffName": "Dr. Mathews",
+      "terms": "Due On Receipt",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Pending",
+      "footer": "Thank You",
+      "total": 409.5,
+      "balance": 409.5,
+      "items": [
+        {
+          "id": "seed-37-49",
+          "itemName": "Back Treatment",
+          "description": "Treatment of back pain",
+          "qty": 1,
+          "unitPrice": 300
+        },
+        {
+          "id": "seed-37-50",
+          "itemName": "Prescribe",
+          "description": "Prescribe medicine for treatment",
+          "qty": 1,
+          "unitPrice": 90
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "appointmentId": 35,
+      "date": "2022-07-09",
+      "patientId": 6,
+      "patientName": "Badger, Mary",
+      "staffName": "Dr. Withers",
+      "terms": "Net 15",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 304.5,
+      "balance": 304.5,
+      "items": []
+    },
+    {
+      "id": 39,
+      "appointmentId": 36,
+      "date": "2022-07-10",
+      "patientId": 8,
+      "patientName": "Beach, Sandy",
+      "staffName": "Dr. Hopkins",
+      "terms": "Net 30",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 493.5,
+      "balance": 493.5,
+      "items": []
+    },
+    {
+      "id": 40,
+      "appointmentId": 37,
+      "date": "2022-07-11",
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "staffName": "Dr. Fredders",
+      "terms": "Net 60",
+      "dueDate": "",
+      "payments": 441,
+      "status": "Fully Paid",
+      "footer": "Thank You",
+      "total": 441,
+      "balance": 0,
+      "items": [
+        {
+          "id": "seed-40-51",
+          "itemName": "Lab Work",
+          "description": "Complete lab work and report",
+          "qty": 1,
+          "unitPrice": 170
+        },
+        {
+          "id": "seed-40-52",
+          "itemName": "Stitches",
+          "description": "Applied stitches to open wound",
+          "qty": 1,
+          "unitPrice": 250
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "appointmentId": 38,
+      "date": "2022-07-01",
+      "patientId": 4,
+      "patientName": "James, John",
+      "staffName": "Dr. Parker",
+      "terms": "Due On Receipt",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Pending",
+      "footer": "Thank You",
+      "total": 315,
+      "balance": 315,
+      "items": []
+    },
+    {
+      "id": 42,
+      "appointmentId": 39,
+      "date": "2022-07-02",
+      "patientId": 5,
+      "patientName": "Perkns, Lisa",
+      "staffName": "Dr. Mathews",
+      "terms": "Net 15",
+      "dueDate": "",
+      "payments": 400,
+      "status": "Part. Paid",
+      "footer": "Thank You",
+      "total": 514.5,
+      "balance": 114.5,
+      "items": []
+    },
+    {
+      "id": 43,
+      "appointmentId": 40,
+      "date": "2022-07-03",
+      "patientId": 2,
+      "patientName": "Richman, Dolores",
+      "staffName": "Dr. Withers",
+      "terms": "Net 30",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 525,
+      "balance": 525,
+      "items": []
+    },
+    {
+      "id": 44,
+      "appointmentId": 41,
+      "date": "2022-07-03",
+      "patientId": 7,
+      "patientName": "Smith, Nancy",
+      "staffName": "Dr. Hopkins",
+      "terms": "Net 60",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 787.5,
+      "balance": 787.5,
+      "items": []
+    },
+    {
+      "id": 45,
+      "appointmentId": 21,
+      "date": "2022-07-15",
+      "patientId": 6,
+      "patientName": "Badger, Mary",
+      "staffName": "Dr. Hopkins",
+      "terms": "Due On Receipt",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Pending",
+      "footer": "Thank You",
+      "total": 304.5,
+      "balance": 304.5,
+      "items": []
+    },
+    {
+      "id": 46,
+      "appointmentId": 22,
+      "date": "2022-07-16",
+      "patientId": 8,
+      "patientName": "Beach, Sandy",
+      "staffName": "Dr. Fredders",
+      "terms": "Net 15",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 493.5,
+      "balance": 493.5,
+      "items": []
+    },
+    {
+      "id": 47,
+      "appointmentId": 23,
+      "date": "2022-07-17",
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "staffName": "Dr. Parker",
+      "terms": "Net 30",
+      "dueDate": "2022-08-16",
+      "payments": 411,
+      "status": "Part. Paid",
+      "footer": "Thank You",
+      "total": 703.5,
+      "balance": 292.5,
+      "items": [
+        {
+          "id": "seed-47-53",
+          "itemName": "Lab Work",
+          "description": "Complete lab work and report",
+          "qty": 1,
+          "unitPrice": 170
+        },
+        {
+          "id": "seed-47-54",
+          "itemName": "x-Ray Film",
+          "description": "Full x-ray and evaluation",
+          "qty": 1,
+          "unitPrice": 500
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "appointmentId": 24,
+      "date": "2022-07-18",
+      "patientId": 4,
+      "patientName": "James, John",
+      "staffName": "Dr. Mathews",
+      "terms": "Net 60",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 787.5,
+      "balance": 787.5,
+      "items": []
+    },
+    {
+      "id": 49,
+      "appointmentId": 25,
+      "date": "2022-07-19",
+      "patientId": 5,
+      "patientName": "Perkns, Lisa",
+      "staffName": "Dr. Withers",
+      "terms": "Net 30",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Pending",
+      "footer": "Thank You",
+      "total": 304.5,
+      "balance": 304.5,
+      "items": []
+    },
+    {
+      "id": 50,
+      "appointmentId": 26,
+      "date": "2022-07-20",
+      "patientId": 2,
+      "patientName": "Richman, Dolores",
+      "staffName": "Dr. Hopkins",
+      "terms": "Net 30",
+      "dueDate": "",
+      "payments": 0,
+      "status": "Unpaid",
+      "footer": "Thank You",
+      "total": 493.5,
+      "balance": 493.5,
+      "items": []
+    },
+    {
+      "id": 51,
+      "appointmentId": 55,
+      "date": "2022-07-15",
+      "patientId": 3,
+      "patientName": "Fredders, Fred",
+      "staffName": "Dr. Mathews",
+      "terms": "Net 15",
+      "dueDate": "2022-07-30",
+      "payments": 200,
+      "status": "Part. Paid",
+      "footer": "Summer Promo",
+      "total": 210,
+      "balance": 10,
+      "items": [
+        {
+          "id": "seed-51-55",
+          "itemName": "Evaluation",
+          "description": "Complete Health Examination & Evaluation",
+          "qty": 1,
+          "unitPrice": 200
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "clinicName": "Clinic Manager",
+    "clinicPhone": "(555) 234-8910",
+    "clinicEmail": "frontdesk@clinicmanager.local",
+    "clinicAddress": "1200 Medical Center Pkwy, Suite 300",
+    "currencySymbol": "₦",
+    "defaultTerms": "Net 30"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Clinic Manager",
+  "description": "Comprehensive clinic operations workspace for patient records, appointment scheduling, itemized invoicing, clinician directory, and service pricing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
