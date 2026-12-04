@@ -1,5 +1,7 @@
-import { useCallback, useEffect, useState } from 'react';
+import { Component, useCallback, useEffect, useState } from 'react';
+import type { ReactNode } from 'react';
 import { clinicApi } from './api/clinicApi';
+import { isValidClinicDatabase } from './data/clinicLogic';
 import { AppointmentsView } from './components/AppointmentsView';
 import { DashboardView } from './components/DashboardView';
 import { InvoicesView } from './components/InvoicesView';
@@ -19,7 +21,53 @@ import type {
   StaffMember,
 } from './types/clinic';
 
+class WorkspaceErrorBoundary extends Component<
+  { children: ReactNode },
+  { hasError: boolean; message: string }
+> {
+  constructor(props: { children: ReactNode }) {
+    super(props);
+    this.state = { hasError: false, message: '' };
+  }
+
+  static getDerivedStateFromError(error: unknown) {
+    return {
+      hasError: true,
+      message: error instanceof Error ? error.message : 'Unexpected workspace error.',
+    };
+  }
+
+  render() {
+    if (this.state.hasError) {
+      return (
+        <div className="flex min-h-screen items-center justify-center bg-slate-50 p-6">
+          <div className="max-w-md rounded-xl border border-slate-200 bg-white p-6 text-center">
+            <h1 className="text-lg font-bold text-slate-900">Clinic Workspace Recovery</h1>
+            <p className="mt-2 text-sm text-slate-600">{this.state.message}</p>
+            <button
+              type="button"
+              onClick={() => window.location.reload()}
+              className="mt-5 rounded-lg bg-blue-700 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-800"
+            >
+              Reload Workspace
+            </button>
+          </div>
+        </div>
+      );
+    }
+    return this.props.children;
+  }
+}
+
 export default function App() {
+  return (
+    <WorkspaceErrorBoundary>
+      <ClinicWorkspace />
+    </WorkspaceErrorBoundary>
+  );
+}
+
+function ClinicWorkspace() {
   const [db, setDb] = useState<ClinicDatabase | null>(null);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState('');
@@ -52,6 +100,9 @@ export default function App() {
     setLoadError('');
     try {
       const data = await clinicApi.getDatabase();
+      if (!isValidClinicDatabase(data)) {
+        throw new Error('Clinic data format is invalid.');
+      }
       setDb(data);
     } catch (err) {
       setLoadError(err instanceof Error ? err.message : 'Unable to load clinic database.');

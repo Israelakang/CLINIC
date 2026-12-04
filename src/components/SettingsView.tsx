@@ -230,7 +230,7 @@ export function SettingsView({
         <div>
           <h2 className="text-base font-semibold text-slate-900">Data Storage, Exports & Backups</h2>
           <p className="mt-1 text-sm text-slate-600">
-            Records are stored on the server in persistent storage so updates remain available across sessions. Download spreadsheet CSVs or full JSON backups at any time.
+            Records are automatically persisted across sessions. Download spreadsheet CSVs or full JSON backups at any time.
           </p>
         </div>
 
