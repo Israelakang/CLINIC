@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import {
   Calendar,
   CreditCard,
+  Globe,
   LayoutDashboard,
   Menu,
   Plus,
@@ -19,6 +20,7 @@ interface LayoutProps {
   clinicName: string;
   primaryActionLabel: string;
   onPrimaryAction: () => void;
+  onViewPublicSite: () => void;
   children: React.ReactNode;
 }
 
@@ -61,6 +63,7 @@ export function Layout({
   clinicName,
   primaryActionLabel,
   onPrimaryAction,
+  onViewPublicSite,
   children,
 }: LayoutProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -147,7 +150,7 @@ export function Layout({
 
       <div className="flex min-h-[calc(100vh-4rem)]">
         {/* Desktop Sidebar */}
-        <aside className="hidden lg:flex w-60 shrink-0 flex-col border-r border-slate-200 bg-white px-3 py-5 no-print">
+        <aside className="hidden lg:flex w-60 shrink-0 flex-col justify-between border-r border-slate-200 bg-white px-3 py-5 no-print">
           <nav className="space-y-6" aria-label="Clinic navigation">
             {navGroups.map((group) => (
               <div key={group.label}>
@@ -178,6 +181,17 @@ export function Layout({
               </div>
             ))}
           </nav>
+
+          <div className="border-t border-slate-200 pt-4">
+            <button
+              type="button"
+              onClick={onViewPublicSite}
+              className="flex w-full items-center gap-3 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2.5 text-left text-sm font-medium text-slate-700 transition-colors hover:bg-slate-100 whitespace-nowrap"
+            >
+              <Globe className="h-4 w-4 shrink-0 text-slate-500" />
+              <span className="truncate">Public Clinic Site</span>
+            </button>
+          </div>
         </aside>
 
         {/* Mobile Drawer */}
@@ -189,7 +203,7 @@ export function Layout({
             }}
           >
             <div className="fixed inset-0 bg-slate-950/40" onClick={() => setMobileMenuOpen(false)} />
-            <aside className="relative z-10 flex w-64 flex-col border-r border-slate-200 bg-white px-3 py-5">
+            <aside className="relative z-10 flex w-64 flex-col justify-between border-r border-slate-200 bg-white px-3 py-5">
               <nav className="space-y-6" aria-label="Mobile clinic navigation">
                 {navGroups.map((group) => (
                   <div key={group.label}>
@@ -220,6 +234,20 @@ export function Layout({
                   </div>
                 ))}
               </nav>
+
+              <div className="border-t border-slate-200 pt-4">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMobileMenuOpen(false);
+                    onViewPublicSite();
+                  }}
+                  className="flex w-full items-center gap-3 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2.5 text-left text-sm font-medium text-slate-700 hover:bg-slate-100 whitespace-nowrap"
+                >
+                  <Globe className="h-4 w-4 shrink-0 text-slate-500" />
+                  <span>Public Clinic Site</span>
+                </button>
+              </div>
             </aside>
           </div>
         )}

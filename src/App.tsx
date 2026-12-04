@@ -7,6 +7,7 @@ import { DashboardView } from './components/DashboardView';
 import { InvoicesView } from './components/InvoicesView';
 import { Layout } from './components/Layout';
 import { PatientsView } from './components/PatientsView';
+import { PublicSiteView } from './components/PublicSiteView';
 import { ServicesView } from './components/ServicesView';
 import { SettingsView } from './components/SettingsView';
 import { StaffView } from './components/StaffView';
@@ -71,8 +72,24 @@ function ClinicWorkspace() {
   const [db, setDb] = useState<ClinicDatabase | null>(null);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState('');
+  const [appMode, setAppMode] = useState<'public' | 'manage'>(() =>
+    typeof window !== 'undefined' && window.location.hash === '#manage' ? 'manage' : 'public'
+  );
   const [section, setSection] = useState<NavigationSection>('dashboard');
   const [toast, setToast] = useState<{ message: string; tone: 'ok' | 'err' } | null>(null);
+
+  const switchMode = useCallback(
+    (nextMode: 'public' | 'manage', targetSection?: NavigationSection) => {
+      if (targetSection) setSection(targetSection);
+      setAppMode(nextMode);
+      if (typeof window !== 'undefined') {
+        const nextHash = nextMode === 'manage' ? '#manage' : '#top';
+        window.history.replaceState(null, '', nextHash);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    },
+    []
+  );
 
   // Cross-view triggers
   const [patientCreateKey, setPatientCreateKey] = useState(0);
@@ -235,7 +252,22 @@ function ClinicWorkspace() {
     }
   };
 
-  const handleRecordPayment = async (id: number, amount: number) => {
+  const handleCreatePatientDirect = async (payload: Omit<Patient, 'id'>): Promise<Patient> => {
+    const created = await clinicApi.createPatient(payload);
+    setDb((prev) => (prev ? { ...prev, patients: [...prev.patients, created] } : prev));
+    return created;
+  };
+
+  const handleCreateAppointmentDirect = async (
+    payload: Omit<Appointment, 'id' | 'patientName'>
+  ): Promise<Appointment> => {
+    const created = await clinicApi.createAppointment(payload);
+    setDb((prev) => (prev ? { ...prev, appointments: [...prev.appointments, created] } : prev));
+    notify('Appointment confirmed');
+    return created;
+  };
+
+  const handleRecordPayment = async (id: number, amount: number): Promise<void> => {
     const updated = await clinicApi.recordPayment(id, amount);
     setDb((prev) =>
       prev
@@ -323,6 +355,32 @@ function ClinicWorkspace() {
     );
   }
 
+  if (appMode === 'public') {
+    return (
+      <>
+        <PublicSiteView
+          db={db}
+          onOpenManagement={(targetSection) => switchMode('manage', targetSection ?? 'dashboard')}
+          onCreatePatient={handleCreatePatientDirect}
+          onCreateAppointment={handleCreateAppointmentDirect}
+          onRecordPayment={handleRecordPayment}
+        />
+
+        {toast && (
+          <div
+            role="status"
+            aria-live="polite"
+            className={`fixed bottom-5 right-5 z-50 rounded-lg px-4 py-2.5 text-sm font-medium text-white shadow-lg no-print ${
+              toast.tone === 'err' ? 'bg-red-700' : 'bg-slate-900'
+            }`}
+          >
+            {toast.message}
+          </div>
+        )}
+      </>
+    );
+  }
+
   return (
     <>
       <Layout
@@ -331,6 +389,7 @@ function ClinicWorkspace() {
         clinicName={db.settings.clinicName}
         primaryActionLabel={topBarActionLabel}
         onPrimaryAction={triggerTopBarAction}
+        onViewPublicSite={() => switchMode('public')}
       >
         {section === 'dashboard' && (
           <DashboardView
